@@ -1,0 +1,6 @@
+audio/
+__pycache__/
+*.m4a
+*.part
+.Rhistory
+.Rproj.user/
